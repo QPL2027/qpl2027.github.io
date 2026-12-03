@@ -17,7 +17,7 @@ The conference particularly emphasizes the use of formal algebraic, logical, com
 
 * Abstract submission deadline: February 12, 2027
 * Paper submission deadline: February 19, 2027
-* Notification: April 4, 2027
+* Notification: April 2, 2027
 * Conference: July 5-9, 2027
 <!-- * [Weekend workshops](/tutorial): -->
 <!-- * [Career Fair](/career_fair): -->
