@@ -113,7 +113,13 @@ suggestions under the proviso that they do not introduce new results.
 {% endcomment %}
 
 ### Programme Committee
-TBA
+
+* Robin Kaarsgaard (University of Southern Denmark, co-chair)
+* John van de Wetering (University of Amsterdam, co-chair)
+* Ana Belén Sainz (ICTQT, University of Gdańsk, co-chair)
+
+Further members to be announced shortly.
+
 {% comment %}
 * Alastair Abbott, Inria Grenoble
 * Matthew Amy, Simon Fraser University
