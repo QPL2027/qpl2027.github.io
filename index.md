@@ -49,7 +49,7 @@ There will be an award for Best Student Paper that will be determined by the
 Program Committee. Papers eligible for the award are those where all the
 authors are students at the time of submission.
 
-For inquiries related to the submission and review process, please write to the PC chair at [Robin Kaarsgaard](mailto:kaarsgaard@imada.sdu.dk) and mention QPL in the subject title. 
+For inquiries related to the submission and review process, please write to PC co-chair [Robin Kaarsgaard](mailto:kaarsgaard@imada.sdu.dk) and mention QPL in the subject title. 
 
 ### Registration
 
